@@ -1,0 +1,6 @@
+{
+  "seed_mid": "1025070",
+  "saved_at": "2025-12-02T18:03:28.572660+00:00",
+  "templates": [],
+  "note": "若 templates 为空，说明接口是通过其他方式加载，后续将退回 Playwright 抓取每个 mid。"
+}

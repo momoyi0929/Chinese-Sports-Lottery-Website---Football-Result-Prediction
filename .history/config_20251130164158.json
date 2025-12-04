@@ -1,0 +1,35 @@
+{
+  "data": {
+    "train_npz": null,
+    "predict_npz": null,
+    "train_csv_dir": "data/train",
+    "predict_csv_dir": "data/future"
+  },
+  "model": {
+    "regression": {
+      "save_dir": "runs/regression",
+      "epochs": 10,
+      "batch_size": 64,
+      "lr": 0.0003,
+      "val_size": 0.2,
+      "hidden_dim": 256,
+      "num_layers": 3
+    },
+    "classifier": {
+      "save_dir": "runs/classifier",
+      "epochs": 120,
+      "batch_size": 256,
+      "lr": 0.0003,
+      "val_size": 0.2,
+      "width": 256,
+      "gamma": 1.5,
+      "label_smoothing": 0.02
+    }
+  },
+  "output": {
+    "embeddings_dir": "outputs/embeddings",
+    "predictions_dir": "outputs/predictions"
+  },
+  "seq_len": 12,
+  "seed": 42
+}

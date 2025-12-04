@@ -1,0 +1,23 @@
+[
+  {
+    "mid": "1025070",
+    "ok": false,
+    "apis": [],
+    "html": "<!DOCTYPE html><html><head><meta charset=\"UTF-8\"><meta content=\"width=device-width,initial-scale=1\" name=\"viewport\"><title>AccessDeny</title><style>html{font-size:30px;font-family:PingFangSC-Regular}.content{padding:0 30px 0;width:1200px}.text1{font-size:1.25em}.text2{font-size:.625em}.text3{font-size:.75em;margin:100px 0}.footer-line{border-top:1px solid #000}</style></head><body style=\"display: block;\"><div class=\"content\"><h1 class=\"err\">访问受限</h1><p class=\"text2\"><span id=\"id1\">请求 ID：</span><span>734671851270177558</span></p><p class=\"text3\">您的请求已被该站点的安全策略拦截。</p><div class=\"footer-line\"><p class=\"text2\"><span id=\"id3\">由 Tencent Cloud EdgeOne 提供防护</span></p></div></div><script>function changeLang(){[\"zh-cn\",\"zh\"].includes((navigator.userLanguage||navigator.language).toLowerCase())&&(document.querySelector(\".err\").innerHTML=\"访问受限\",document.querySelector(\".text3\").innerHTML=\"您的请求已被该站点的安全策略拦截。\",document.querySelector(\"#id1\").innerHTML=\"请求 ID：\",document.querySelector(\"#id3\").innerHTML=\"由 Tencent Cloud EdgeOne 提供防护\"),document.body.style=\"display: block\"}changeLang()</script></body></html>",
+    "fetched_at": "2025-12-02T18:45:28.093808+00:00"
+  },
+  {
+    "mid": "1011000",
+    "ok": false,
+    "apis": [],
+    "html": "<!DOCTYPE html><html><head><meta charset=\"UTF-8\"><meta content=\"width=device-width,initial-scale=1\" name=\"viewport\"><title>AccessDeny</title><style>html{font-size:30px;font-family:PingFangSC-Regular}.content{padding:0 30px 0;width:1200px}.text1{font-size:1.25em}.text2{font-size:.625em}.text3{font-size:.75em;margin:100px 0}.footer-line{border-top:1px solid #000}</style></head><body style=\"display: block;\"><div class=\"content\"><h1 class=\"err\">访问受限</h1><p class=\"text2\"><span id=\"id1\">请求 ID：</span><span>7412251288919965342</span></p><p class=\"text3\">您的请求已被该站点的安全策略拦截。</p><div class=\"footer-line\"><p class=\"text2\"><span id=\"id3\">由 Tencent Cloud EdgeOne 提供防护</span></p></div></div><script>function changeLang(){[\"zh-cn\",\"zh\"].includes((navigator.userLanguage||navigator.language).toLowerCase())&&(document.querySelector(\".err\").innerHTML=\"访问受限\",document.querySelector(\".text3\").innerHTML=\"您的请求已被该站点的安全策略拦截。\",document.querySelector(\"#id1\").innerHTML=\"请求 ID：\",document.querySelector(\"#id3\").innerHTML=\"由 Tencent Cloud EdgeOne 提供防护\"),document.body.style=\"display: block\"}changeLang()</script></body></html>",
+    "fetched_at": "2025-12-02T18:45:46.533399+00:00"
+  },
+  {
+    "mid": "2035673",
+    "ok": false,
+    "apis": [],
+    "html": "<!DOCTYPE html><html><head><meta charset=\"UTF-8\"><meta content=\"width=device-width,initial-scale=1\" name=\"viewport\"><title>AccessDeny</title><style>html{font-size:30px;font-family:PingFangSC-Regular}.content{padding:0 30px 0;width:1200px}.text1{font-size:1.25em}.text2{font-size:.625em}.text3{font-size:.75em;margin:100px 0}.footer-line{border-top:1px solid #000}</style></head><body style=\"display: block;\"><div class=\"content\"><h1 class=\"err\">访问受限</h1><p class=\"text2\"><span id=\"id1\">请求 ID：</span><span>9469975144388419190</span></p><p class=\"text3\">您的请求已被该站点的安全策略拦截。</p><div class=\"footer-line\"><p class=\"text2\"><span id=\"id3\">由 Tencent Cloud EdgeOne 提供防护</span></p></div></div><script>function changeLang(){[\"zh-cn\",\"zh\"].includes((navigator.userLanguage||navigator.language).toLowerCase())&&(document.querySelector(\".err\").innerHTML=\"访问受限\",document.querySelector(\".text3\").innerHTML=\"您的请求已被该站点的安全策略拦截。\",document.querySelector(\"#id1\").innerHTML=\"请求 ID：\",document.querySelector(\"#id3\").innerHTML=\"由 Tencent Cloud EdgeOne 提供防护\"),document.body.style=\"display: block\"}changeLang()</script></body></html>",
+    "fetched_at": "2025-12-02T18:46:06.363914+00:00"
+  }
+]
